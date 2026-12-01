@@ -21,10 +21,6 @@ GT_CLOUD_API_KEY=<secret_ref> # Reference your own key from a Griptape Secret
 
 This sample is intended to run as a Griptape Cloud hosted Structure.
 
-### Deploying your Structure code to Griptape Cloud
-
-Follow the instructions in the main README of this repo to deploy this Structure to your Griptape Cloud account.
-
 ### Creating the Slack App Integration
 
 1. Go to [Griptape Cloud Integrations](https://cloud.griptape.ai/structures/create) and fill out the form for creating a Slack integration.
